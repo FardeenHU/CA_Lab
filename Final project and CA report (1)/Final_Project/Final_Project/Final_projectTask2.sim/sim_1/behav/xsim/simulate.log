@@ -1,0 +1,6 @@
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+PASS: switches=5 -> LEDs=5 (board value)
+PASS: switches=10 -> LEDs=55 (board value)
+ALL FPGA TASK 2 TESTS PASSED
+$finish called at time : 3016595 ns : File "D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_FPGA_task2_fib.v" Line 29

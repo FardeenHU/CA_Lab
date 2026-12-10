@@ -1,0 +1,14 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_FPGA_Top.v,1796108000,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_FPGA_task2_fib.v,,tb_FPGA_Top,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_FPGA_task2_fib.v,1796194695,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_task2_fib_wave.v,,tb_FPGA_task2_fib,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_task2_fib_wave.v,1796107803,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_task2_fibonacci.v,,tb_task2_fib_wave,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_task2_fibonacci.v,1796111047,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_task2_selftest.v,,tb_task2_fibonacci,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_task2_selftest.v,1796107876,verilog,,,,tb_task2_selftest,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/ClockDivider.v,1796107314,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/FPGA_Top.v,,ClockDivider,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/FPGA_Top.v,1796107350,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/TopLevelProcessor.v,,FPGA_Top,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/TopLevelProcessor.v,1796107208,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/debouncer.v,,ALU;ALUControl;AddressDecoder;BranchControl;DataMemory;MainControl;ProgramCounter;RegisterFile;TopLevelProcessor;addressDecoderTop;branchAdder;immGen;instructionMemory;mux2;pcAdder,,,,,,,,
+D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sources_1/new/debouncer.v,1796107335,verilog,,D:/CA/CA-labs/Vivado_labs/lab07/Final_projectTask2/Final_projectTask2.srcs/sim_1/new/tb_FPGA_task2_fib.v,,debouncer,,,,,,,,

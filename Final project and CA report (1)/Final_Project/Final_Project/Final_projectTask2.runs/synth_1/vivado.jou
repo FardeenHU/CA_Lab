@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Dec  2 14:54:40 2026
+# Process ID: 23224
+# Current directory: D:/CA/CA-labs/Vivado_labs/Final_Project/Final_projectTask2.runs/synth_1
+# Command line: vivado.exe -log FPGA_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FPGA_Top.tcl
+# Log file: D:/CA/CA-labs/Vivado_labs/Final_Project/Final_projectTask2.runs/synth_1/FPGA_Top.vds
+# Journal file: D:/CA/CA-labs/Vivado_labs/Final_Project/Final_projectTask2.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source FPGA_Top.tcl -notrace

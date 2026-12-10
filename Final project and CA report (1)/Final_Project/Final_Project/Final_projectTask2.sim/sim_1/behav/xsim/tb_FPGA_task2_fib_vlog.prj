@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Final_projectTask2.srcs/sources_1/new/ClockDivider.v" \
+"../../../../Final_projectTask2.srcs/sources_1/new/FPGA_Top.v" \
+"../../../../Final_projectTask2.srcs/sources_1/new/TopLevelProcessor.v" \
+"../../../../Final_projectTask2.srcs/sources_1/new/debouncer.v" \
+"../../../../Final_projectTask2.srcs/sim_1/new/tb_FPGA_task2_fib.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

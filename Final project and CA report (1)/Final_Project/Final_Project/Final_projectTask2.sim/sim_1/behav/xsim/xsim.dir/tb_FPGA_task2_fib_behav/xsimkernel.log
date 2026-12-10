@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_FPGA_task2_fib_behav/xsimk.exe -simmode gui -wdb tb_FPGA_task2_fib_behav.wdb -simrunnum 0 -socket 61730
+Design successfully loaded
+Design Loading Memory Usage: 8072 KB (Peak: 8072 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 17252 KB (Peak: 17252 KB)
+Simulation CPU Usage: 6483 ms
